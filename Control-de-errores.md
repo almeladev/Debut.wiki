@@ -1,1 +1,1 @@
--
+Debut se encarga de gestionar los errores y mostrar información de estos con el modo debug activado. La clase encargada de esto es [core/Handler.php](https://github.com/DanMnez/Debut/blob/master/core/Handler.php)
