@@ -1,3 +1,3 @@
 Debut se encarga de gestionar los errores y mostrar información de estos con un informe de ejecución. La clase encargada de esto es [core/Handler.php](https://github.com/DanMnez/Debut/blob/master/core/Handler.php)
 
-Si el modo debug está activado en **app/config.php**, los errores se mostrarán en el navegador mientras en si el modo debug está desactivado los errores que ocurran irán a parar al directorio [logs](https://github.com/DanMnez/Debut/tree/master/storage/logs) para estár al corriente de cuando ocurrió el error y porqué.
+Si el modo debug está activado en **app/config.php**, los errores se mostrarán en el navegador mientras en si el modo debug está desactivado los errores que ocurran se generarán en un fichero en el directorio [logs](https://github.com/DanMnez/Debut/tree/master/storage/logs) para estár al corriente de cuando ocurrió el error y porqué.
