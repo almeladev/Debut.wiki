@@ -28,3 +28,5 @@ Es necesario dar permisos a la carpeta "storage" y a sus subcarpetas: <code>$ ch
 ));
 </code></pre>
 ¡Genial para el modo producción!
+
+Podemos además en un futuro establecer nuevas configuraciones en el directorio **config**
