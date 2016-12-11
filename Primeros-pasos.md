@@ -8,7 +8,14 @@ Los datos por defecto del servidor son los siguientes:
 * CPUs: <code>1</code>
 * Ip: <code>192.168.56.101</code>
 
-Si no usas Vagrant, puedes instalar Debut y su base de datos manualmente en tu servidor si cumple con los requerimientos de la aplicación.
+Si no usas Vagrant, puedes instalar Debut y su base de datos manualmente en tu servidor si cumple con los requerimientos de la aplicación:
+
+<ul>
+<li>PHP 5.3.0+</li>
+<li>Módulo reescritura para urls amigables (mod_rewrite) activado</li>
+<li>Composer</li>
+</ul>
+
 ### **Configuración**
 
 Una vez tengamos Debut corriendo en nuestro servidor, debemos establecer la configuración que tendrá nuestro framework. El archivo de configuración que usa Debut se encuentra en <b>app/config.php</b>, en él debemos establecer nuestra configuración propia.
