@@ -15,4 +15,4 @@
 <li>storage</li>
 </ul>
 
-Se trata de una estructura sencilla y ordenada, donde los controladores, los modelos y las vistas se encuentran en el mismo directorio.
+La estructura de Debut está pensada para ser versátil y escalable. Se trata de una estructura sencilla y ordenada, donde los controladores, los modelos y las vistas se encuentran en el mismo directorio.
